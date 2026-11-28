@@ -258,11 +258,10 @@
       "phone": "Enter a valid Egyptian number. Example: 01012345678",
       "terms": "You must accept the terms to continue"
     },
+    
     "hasAccount": "Already have an account?",
-    "login": "Login"
-  },
-  "errors": {
-    "failed": "Login failed, please try again",
+    "login": "Login",
+     "failed": "Login failed, please try again",
     "name": {
       "required": "Name is required. Example: Ahmed Ali",
       "minlength": "Name is too short, use at least 3 characters. Example: Ahmed Ali",
@@ -285,7 +284,9 @@
       "pattern": "Enter a valid Egyptian number. Example: 01012345678"
     },
     "terms": "You must accept the terms to continue"
+
   },
+ 
   "common": {
     "dir": "ltr"
   },
