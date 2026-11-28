@@ -21,15 +21,26 @@ export class CheckService {
   // }
 
 
-  Checkoutsession(id: string, data: object): Observable<any> {
-  const origin = this.document.location.origin;
+  // Checkoutsession(id: string, data: object): Observable<any> {
+  // const origin = this.document.location.origin;
 
-  const params = new HttpParams().set('url', origin);
+  // const params = new HttpParams().set('url', origin);
+
+  // return this.httpClient.post(
+  //   `${environment.baseUrl}orders/checkout-session/${id}`,
+  //   data,
+  //   { params }
+  // );
+  // }
+
+  Checkoutsession(id: string, data: object): Observable<any> {
+  const primaryUrl = 'https://fresh-cart-kappa-two.vercel.app';
+  const params = new HttpParams().set('url', primaryUrl);
 
   return this.httpClient.post(
     `${environment.baseUrl}orders/checkout-session/${id}`,
     data,
     { params }
   );
-  }
+}
 }
