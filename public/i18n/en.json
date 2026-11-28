@@ -577,5 +577,39 @@
     "SECURE": "Secure",
     "FAST_DELIVERY": "Fast Delivery",
     "EASY_RETURNS": "Easy Returns"
+  },"errors": {
+  "email": {
+    "required": "Email is required. Example: ahmed@gmail.com",
+    "invalid": "Invalid email format. Example: ahmed@gmail.com"
+  },
+  "password": {
+    "required": "Password is required"
+  },
+  "rememberMe": {
+    "required": "Please check Keep me signed in to continue"
   }
+},"errors": {
+  "name": {
+    "required": "Name is required. Example: Ahmed Ali",
+    "minlength": "Name is too short, use at least 3 characters. Example: Ahmed Ali",
+    "maxlength": "Name is too long, use at most 20 characters"
+  },
+  "email": {
+    "required": "Email is required. Example: ahmed@gmail.com",
+    "invalid": "Invalid email format. Example: ahmed@gmail.com"
+  },
+  "password": {
+    "required": "Password is required. Example: Ahmed@123",
+    "pattern": "At least 8 characters with a letter, a number and a symbol. Example: Ahmed@123"
+  },
+  "rePassword": {
+    "required": "Please confirm your password",
+    "mismatch": "Passwords do not match"
+  },
+  "phone": {
+    "required": "Phone number is required. Example: 01012345678",
+    "pattern": "Enter a valid Egyptian number. Example: 01012345678"
+  },
+  "terms": "You must accept the terms to continue"
+}
 }
