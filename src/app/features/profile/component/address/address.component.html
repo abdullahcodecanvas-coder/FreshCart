@@ -10,7 +10,7 @@
     <button
       type="button"
       [disabled]="isAddressExist()"
-      (click)="addressDialog.showModal()"
+      (click)="openAdd(addressDialog)"
       class="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-green-600 hover:bg-green-700 disabled:opacity-50 disabled:cursor-not-allowed text-white text-sm font-medium transition"
     >
       <i class="fa-solid fa-plus text-xs"></i>
@@ -76,7 +76,7 @@
 
   </div>
 
-  <!-- ================= Add Address Modal ================= -->
+  <!-- ================= Add / Edit Address Modal ================= -->
   <dialog
     #addressDialog
     (click)="$event.target === addressDialog && addressDialog.close()"
@@ -105,6 +105,34 @@
         >
           <i class="fa-solid fa-xmark"></i>
         </button>
+      </div>
+
+      <!-- Map -->
+      <div class="mb-4">
+        <div class="flex items-center justify-between mb-2">
+          <label class="text-sm font-medium text-gray-800">
+            {{ 'ADDRESSES.FORM.MAP.LABEL' | translate }}
+          </label>
+          <button
+            type="button"
+            (click)="useMyLocation()"
+            [disabled]="isLocating()"
+            class="inline-flex items-center gap-1.5 text-xs font-medium text-green-600 hover:text-green-700 disabled:opacity-50"
+          >
+            <i class="fa-solid fa-crosshairs"></i>
+            <span>{{ 'ADDRESSES.FORM.MAP.MY_LOCATION' | translate }}</span>
+          </button>
+        </div>
+
+        <div
+          #mapContainer
+          class="w-full h-56 rounded-xl border border-gray-200 overflow-hidden z-0"
+        ></div>
+
+        @if (locationError()) {
+          <p class="text-xs text-red-500 mt-2">{{ locationError() }}</p>
+        }
+        <p class="text-xs text-gray-400 mt-2">{{ 'ADDRESSES.FORM.MAP.HINT' | translate }}</p>
       </div>
 
       <!-- Inputs -->

@@ -25,13 +25,16 @@ export class DetailsbrandComponent {
       this.loading.set(true);
 
       this.brandService.getIdBrands(id).subscribe({
-        next: (res) => this.products.set(res.data),
+        next: (res) => {this.products.set(res.data)
+          console.log(res)
+        },
         error: (err) => console.log(err),
       });
 
       this.brandService.getIdBrands(id).subscribe({
         next: (res) => {
           this.brand.set(res.data);
+          console.log(res)
           this.loading.set(false);
         },
         error: (err) => {

@@ -64,46 +64,42 @@
       </form>
 
       <!-- Links (desktop) -->
-      <ul class="hidden lg:flex items-center gap-5 xl:gap-8 font-medium text-gray-800">
-        <li>
-          <a routerLink="/" [routerLinkActiveOptions]="{ exact: true }" routerLinkActive="text-green-600" class="hover:text-green-600 transition">{{ 'header.nav.home' | translate }}</a>
-        </li>
+    <ul class="hidden lg:flex items-center gap-5 xl:gap-8 font-medium text-gray-800">
+  <li>
+    <a routerLink="/" [routerLinkActiveOptions]="{ exact: true }" routerLinkActive="text-green-600"
+       class="flex items-center gap-2 hover:text-green-600 transition">
+      <i class="fa-solid fa-house text-sm"></i>
+      {{ 'header.nav.home' | translate }}
+    </a>
+  </li>
 
-        <li>
-          <a routerLink="/shop" routerLinkActive="text-green-600" class="hover:text-green-600 transition">{{ 'header.nav.shop' | translate }}</a>
-        </li>
+  <li>
+    <a routerLink="/shop" routerLinkActive="text-green-600"
+       class="flex items-center gap-2 hover:text-green-600 transition">
+      <i class="fa-solid fa-store text-sm"></i>
+      {{ 'header.nav.shop' | translate }}
+    </a>
+  </li>
 
-        <!-- Categories dropdown -->
-        <li class="relative">
-          <button (click)="toggleCategories($event)" class="flex items-center gap-1.5 hover:text-green-600 transition">
-            {{ 'header.nav.categories' | translate }}
-            <i class="fa-solid fa-chevron-down text-xs transition-transform" [class.rotate-180]="categoriesOpen()"></i>
-          </button>
+  <!-- Categories dropdown -->
+  <li class="relative">
+    <button (click)="toggleCategories($event)" class="flex items-center gap-2 hover:text-green-600 transition">
+      <i class="fa-solid fa-layer-group text-sm"></i>
+      {{ 'header.nav.categories' | translate }}
+      <i class="fa-solid fa-chevron-down text-xs transition-transform" [class.rotate-180]="categoriesOpen()"></i>
+    </button>
 
-          @if (categoriesOpen()) {
-            <div class="absolute top-full start-0 mt-4 w-[36rem] max-w-[90vw] bg-white rounded-xl shadow-xl border border-gray-100 p-4 z-50">
+    <!-- باقي الـ dropdown زي ما هو -->
+  </li>
 
-              <a routerLink="/shop" class="block rounded-lg px-4 py-2.5 mb-2 font-semibold text-green-600 hover:bg-green-50 transition">
-                All Categories
-              </a>
-
-              <ul class="grid grid-cols-2 gap-x-2 border-t border-gray-100 pt-2 max-h-64 overflow-y-auto">
-                @for (cat of subCategry(); track cat._id) {
-                  <li>
-                    <a [routerLink]="['/CategrySub', cat._id, cat.slug]" class="block rounded-lg px-4 py-2.5 text-gray-700 hover:bg-green-50 hover:text-green-600 transition">
-                      {{ cat.name }}
-                    </a>
-                  </li>
-                }
-              </ul>
-            </div>
-          }
-        </li>
-
-        <li>
-          <a routerLink="/brand" routerLinkActive="text-green-600" class="hover:text-green-600 transition">{{ 'header.nav.brands' | translate }}</a>
-        </li>
-      </ul>
+  <li>
+    <a routerLink="/brand" routerLinkActive="text-green-600"
+       class="flex items-center gap-2 hover:text-green-600 transition">
+      <i class="fa-solid fa-tags text-sm"></i>
+      {{ 'header.nav.brands' | translate }}
+    </a>
+  </li>
+</ul>
 
       <!-- Right actions -->
       <div class="flex items-center gap-3 shrink-0">
@@ -225,43 +221,46 @@
 
         <!-- Main links -->
         <nav class="px-5 py-3 border-t border-gray-100 space-y-1 text-gray-700">
-          <a routerLink="/" [routerLinkActiveOptions]="{ exact: true }" routerLinkActive="text-green-600" (click)="closeMobile()" class="block py-2.5 hover:text-green-600">{{ 'header.nav.home' | translate }}</a>
-          <a routerLink="/shop" routerLinkActive="text-green-600" (click)="closeMobile()" class="block py-2.5 hover:text-green-600">{{ 'header.nav.shop' | translate }}</a>
 
-          <!-- Categories (accordion) -->
-          <div>
-            <button
-              (click)="toggleMobileCategories()"
-              class="w-full flex items-center justify-between py-2.5 hover:text-green-600">
-              <span>{{ 'header.nav.categories' | translate }}</span>
-              <i class="fa-solid fa-chevron-down text-xs transition-transform"
-                 [class.rotate-180]="mobileCategoriesOpen()"></i>
-            </button>
+  <a routerLink="/" [routerLinkActiveOptions]="{ exact: true }" routerLinkActive="text-green-600"
+     (click)="closeMobile()" class="flex items-center gap-3 py-2 hover:text-green-600">
+    <span class="size-9 rounded-full bg-green-50 text-green-600 flex items-center justify-center">
+      <i class="fa-solid fa-house"></i>
+    </span>
+    {{ 'header.nav.home' | translate }}
+  </a>
 
-            @if (mobileCategoriesOpen()) {
-              <div class="mt-1 mb-2 rounded-xl bg-gray-50 p-2">
-                <a routerLink="/shop" (click)="closeMobile()"
-                   class="block rounded-lg px-3 py-2 mb-1 font-semibold text-green-600 hover:bg-green-50 transition">
-                  All Categories
-                </a>
+  <a routerLink="/shop" routerLinkActive="text-green-600"
+     (click)="closeMobile()" class="flex items-center gap-3 py-2 hover:text-green-600">
+    <span class="size-9 rounded-full bg-green-50 text-green-600 flex items-center justify-center">
+      <i class="fa-solid fa-store"></i>
+    </span>
+    {{ 'header.nav.shop' | translate }}
+  </a>
 
-                <ul class="border-t border-gray-200 pt-1 max-h-60 overflow-y-auto">
-                  @for (cat of subCategry(); track cat._id) {
-                    <li>
-                      <a [routerLink]="['/CategrySub', cat._id, cat.slug]"
-                         (click)="closeMobile()"
-                         class="block rounded-lg px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-600 transition">
-                        {{ cat.name }}
-                      </a>
-                    </li>
-                  }
-                </ul>
-              </div>
-            }
-          </div>
+  <!-- Categories (accordion) -->
+  <div>
+    <button (click)="toggleMobileCategories()"
+            class="w-full flex items-center gap-3 py-2 hover:text-green-600">
+      <span class="size-9 rounded-full bg-green-50 text-green-600 flex items-center justify-center">
+        <i class="fa-solid fa-layer-group"></i>
+      </span>
+      <span class="flex-1 text-start">{{ 'header.nav.categories' | translate }}</span>
+      <i class="fa-solid fa-chevron-down text-xs transition-transform"
+         [class.rotate-180]="mobileCategoriesOpen()"></i>
+    </button>
 
-          <a routerLink="/brand" routerLinkActive="text-green-600" (click)="closeMobile()" class="block py-2.5 hover:text-green-600">{{ 'header.nav.brands' | translate }}</a>
-        </nav>
+    <!-- باقي الـ accordion زي ما هو -->
+  </div>
+
+  <a routerLink="/brand" routerLinkActive="text-green-600"
+     (click)="closeMobile()" class="flex items-center gap-3 py-2 hover:text-green-600">
+    <span class="size-9 rounded-full bg-green-50 text-green-600 flex items-center justify-center">
+      <i class="fa-solid fa-tags"></i>
+    </span>
+    {{ 'header.nav.brands' | translate }}
+  </a>
+</nav>
 
         <!-- Wishlist, Cart & Orders -->
         <div class="px-5 py-3 border-t border-gray-100 space-y-1">

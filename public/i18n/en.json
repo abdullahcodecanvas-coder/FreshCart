@@ -258,10 +258,9 @@
       "phone": "Enter a valid Egyptian number. Example: 01012345678",
       "terms": "You must accept the terms to continue"
     },
-    
     "hasAccount": "Already have an account?",
     "login": "Login",
-     "failed": "Login failed, please try again",
+    "failed": "Login failed, please try again",
     "name": {
       "required": "Name is required. Example: Ahmed Ali",
       "minlength": "Name is too short, use at least 3 characters. Example: Ahmed Ali",
@@ -284,9 +283,7 @@
       "pattern": "Enter a valid Egyptian number. Example: 01012345678"
     },
     "terms": "You must accept the terms to continue"
-
   },
- 
   "common": {
     "dir": "ltr"
   },
@@ -432,41 +429,6 @@
       "startShopping": "Start Shopping"
     }
   },
-  "ADDRESSES": {
-    "TITLE": "My Addresses",
-    "SUBTITLE": "Manage your saved delivery addresses",
-    "ADD_BUTTON": "Add Address",
-    "EMPTY": "No saved addresses yet",
-    "MODAL": {
-      "TITLE": "Add New Address",
-      "SUBTITLE": "Enter your delivery details"
-    },
-    "FORM": {
-      "NAME": {
-        "LABEL": "Address Name",
-        "PLACEHOLDER": "Home"
-      },
-      "DETAILS": {
-        "LABEL": "Details",
-        "PLACEHOLDER": "Street, building, apartment"
-      },
-      "PHONE": {
-        "LABEL": "Phone",
-        "PLACEHOLDER": "01xxxxxxxxx"
-      },
-      "CITY": {
-        "LABEL": "City",
-        "PLACEHOLDER": "Cairo"
-      }
-    },
-    "ACTIONS": {
-      "EDIT": "Edit address",
-      "DELETE": "Delete address",
-      "CLOSE": "Close",
-      "CANCEL": "Cancel",
-      "SAVE": "Save Address"
-    }
-  },
   "ACCOUNT": {
     "TITLE": "Account"
   },
@@ -577,39 +539,72 @@
     "SECURE": "Secure",
     "FAST_DELIVERY": "Fast Delivery",
     "EASY_RETURNS": "Easy Returns"
-  },"errors": {
-  "email": {
-    "required": "Email is required. Example: ahmed@gmail.com",
-    "invalid": "Invalid email format. Example: ahmed@gmail.com"
   },
-  "password": {
-    "required": "Password is required"
+  "errors": {
+    "name": {
+      "required": "Name is required. Example: Ahmed Ali",
+      "minlength": "Name is too short, use at least 3 characters. Example: Ahmed Ali",
+      "maxlength": "Name is too long, use at most 20 characters"
+    },
+    "email": {
+      "required": "Email is required. Example: ahmed@gmail.com",
+      "invalid": "Invalid email format. Example: ahmed@gmail.com"
+    },
+    "password": {
+      "required": "Password is required",
+      "pattern": "At least 8 characters with a letter, a number and a symbol. Example: Ahmed@123"
+    },
+    "rePassword": {
+      "required": "Please confirm your password",
+      "mismatch": "Passwords do not match"
+    },
+    "phone": {
+      "required": "Phone number is required. Example: 01012345678",
+      "pattern": "Enter a valid Egyptian number. Example: 01012345678"
+    },
+    "rememberMe": {
+      "required": "Please check Keep me signed in to continue"
+    },
+    "terms": "You must accept the terms to continue"
   },
-  "rememberMe": {
-    "required": "Please check Keep me signed in to continue"
+  "ADDRESSES": {
+    "TITLE": "My Addresses",
+    "SUBTITLE": "Manage your saved delivery addresses",
+    "ADD_BUTTON": "Add Address",
+    "EMPTY": "No saved addresses yet",
+    "MODAL": {
+      "TITLE": "Add New Address",
+      "SUBTITLE": "Enter your delivery details"
+    },
+    "FORM": {
+      "MAP": {
+        "LABEL": "Select your location on the map",
+        "MY_LOCATION": "Use my current location",
+        "HINT": "Click on the map to pick your address and the fields will be filled automatically"
+      },
+      "NAME": {
+        "LABEL": "Address Name",
+        "PLACEHOLDER": "Home"
+      },
+      "DETAILS": {
+        "LABEL": "Details",
+        "PLACEHOLDER": "Street, building, apartment"
+      },
+      "PHONE": {
+        "LABEL": "Phone",
+        "PLACEHOLDER": "01xxxxxxxxx"
+      },
+      "CITY": {
+        "LABEL": "City",
+        "PLACEHOLDER": "Cairo"
+      }
+    },
+    "ACTIONS": {
+      "EDIT": "Edit address",
+      "DELETE": "Delete address",
+      "CLOSE": "Close",
+      "CANCEL": "Cancel",
+      "SAVE": "Save Address"
+    }
   }
-},"errors": {
-  "name": {
-    "required": "Name is required. Example: Ahmed Ali",
-    "minlength": "Name is too short, use at least 3 characters. Example: Ahmed Ali",
-    "maxlength": "Name is too long, use at most 20 characters"
-  },
-  "email": {
-    "required": "Email is required. Example: ahmed@gmail.com",
-    "invalid": "Invalid email format. Example: ahmed@gmail.com"
-  },
-  "password": {
-    "required": "Password is required. Example: Ahmed@123",
-    "pattern": "At least 8 characters with a letter, a number and a symbol. Example: Ahmed@123"
-  },
-  "rePassword": {
-    "required": "Please confirm your password",
-    "mismatch": "Passwords do not match"
-  },
-  "phone": {
-    "required": "Phone number is required. Example: 01012345678",
-    "pattern": "Enter a valid Egyptian number. Example: 01012345678"
-  },
-  "terms": "You must accept the terms to continue"
-}
 }

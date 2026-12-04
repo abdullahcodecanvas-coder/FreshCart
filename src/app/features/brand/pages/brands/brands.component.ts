@@ -18,7 +18,10 @@ export class BrandsComponent {
 
   ngOnInit(): void {
     this.brandService.getAllBrands().subscribe({
-      next: (res) => this.brands.set(res.data),
+      next:(res)=>{
+        this.brands.set(res.data)
+        console.log(res)
+      },
       error: (err) => console.log(err),
     });
   }
