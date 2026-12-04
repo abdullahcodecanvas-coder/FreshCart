@@ -1,7 +1,11 @@
 {
+  "common": {
+    "dir": "ltr"
+  },
+
   "header": {
     "topBar": {
-      "freeShipping": "Free Shipping on Orders 500 EGP",
+      "freeShipping": "Free Shipping on Orders over 500 EGP",
       "newArrivals": "New Arrivals Daily",
       "phone": "+20 2 1234 5678",
       "email": "support@freshcart.com",
@@ -38,6 +42,7 @@
     "signIn": "Sign In",
     "logout": "Logout"
   },
+
   "footer": {
     "features": {
       "freeShipping": "Free Shipping",
@@ -75,15 +80,18 @@
     },
     "rights": "© {{ year }} FreshCart. All rights reserved."
   },
+
   "SECTIONS": {
     "FEATURED": "Featured",
     "PRODUCTS": "Products",
     "NO_RESULTS": "No results found"
   },
+
   "SECTIONS20": {
     "YOU_MAY_ALSO": "You May Also",
     "LIKE": "Like"
   },
+
   "homeSlider": {
     "slide1": {
       "alt": "Fast & Free Delivery",
@@ -107,6 +115,7 @@
       "secondaryBtn": "View Deals"
     }
   },
+
   "categoriesSection": {
     "title": "Shop By",
     "highlight": "Category",
@@ -124,6 +133,7 @@
       "electronics": "Electronics"
     }
   },
+
   "promoBanner": {
     "leftCard": {
       "tag": "Deal of the Day",
@@ -144,6 +154,42 @@
       "button": "Explore Now"
     }
   },
+
+  "promos": {
+    "bankInstallment": {
+      "title": "Installments with Banque Misr",
+      "desc": "Up to 24 months, 0% interest"
+    },
+    "buyNow": {
+      "title": "Buy now, pay later",
+      "desc": "Start with 0% down payment"
+    },
+    "discount": {
+      "title": "20% off",
+      "desc": "On your first order"
+    },
+    "freeShipping": {
+      "title": "Free shipping",
+      "desc": "On orders over 500 EGP"
+    },
+    "freshProducts": {
+      "title": "Always fresh",
+      "desc": "Picked and delivered the same day"
+    },
+    "support": {
+      "title": "24/7 support",
+      "desc": "We're here whenever you need us"
+    },
+    "easyReturn": {
+      "title": "Easy returns",
+      "desc": "Free returns within 14 days"
+    },
+    "securePayment": {
+      "title": "Secure payment",
+      "desc": "Your payments are always protected"
+    }
+  },
+
   "shop": {
     "breadcrumb": {
       "home": "Home"
@@ -153,6 +199,7 @@
       "subtitle": "Explore our complete product collection"
     }
   },
+
   "login": {
     "hero": {
       "imageAlt": "FreshCart shopping cart full of fresh vegetables",
@@ -195,11 +242,19 @@
       "rating": "4.9 Rating"
     },
     "errors": {
+      "email": {
+        "required": "Email is required. Example: ahmed@gmail.com",
+        "invalid": "Invalid email format. Example: ahmed@gmail.com"
+      },
+      "password": {
+        "required": "Password is required"
+      },
       "rememberMe": {
         "required": "Please check Keep me signed in to continue"
       }
     }
   },
+
   "register": {
     "hero": {
       "welcomePrefix": "Welcome to ",
@@ -251,76 +306,34 @@
       "submit": "Create My Account"
     },
     "errors": {
-      "name": "Name must be between 3 and 20 characters",
-      "email": "Please enter a valid email",
-      "password": "Password must be at least 8 characters with a letter, a number and a symbol",
-      "mismatch": "Passwords do not match",
-      "phone": "Enter a valid Egyptian number. Example: 01012345678",
+      "name": {
+        "required": "Name is required. Example: Ahmed Ali",
+        "minlength": "Name is too short, use at least 3 characters. Example: Ahmed Ali",
+        "maxlength": "Name is too long, use at most 20 characters"
+      },
+      "email": {
+        "required": "Email is required. Example: ahmed@gmail.com",
+        "invalid": "Invalid email format. Example: ahmed@gmail.com"
+      },
+      "password": {
+        "required": "Password is required. Example: Ahmed@123",
+        "pattern": "At least 8 characters with a letter, a number and a symbol. Example: Ahmed@123"
+      },
+      "rePassword": {
+        "required": "Please confirm your password",
+        "mismatch": "Passwords do not match"
+      },
+      "phone": {
+        "required": "Phone number is required. Example: 01012345678",
+        "pattern": "Enter a valid Egyptian number. Example: 01012345678"
+      },
       "terms": "You must accept the terms to continue"
     },
     "hasAccount": "Already have an account?",
     "login": "Login",
-    "failed": "Login failed, please try again",
-    "name": {
-      "required": "Name is required. Example: Ahmed Ali",
-      "minlength": "Name is too short, use at least 3 characters. Example: Ahmed Ali",
-      "maxlength": "Name is too long, use at most 20 characters"
-    },
-    "email": {
-      "required": "Email is required. Example: ahmed@gmail.com",
-      "invalid": "Invalid email format. Example: ahmed@gmail.com"
-    },
-    "password": {
-      "required": "Password is required. Example: Ahmed@123",
-      "pattern": "At least 8 characters with a letter, a number and a symbol. Example: Ahmed@123"
-    },
-    "rePassword": {
-      "required": "Please confirm your password",
-      "mismatch": "Passwords do not match"
-    },
-    "phone": {
-      "required": "Phone number is required. Example: 01012345678",
-      "pattern": "Enter a valid Egyptian number. Example: 01012345678"
-    },
-    "terms": "You must accept the terms to continue"
+    "failed": "Login failed, please try again"
   },
-  "common": {
-    "dir": "ltr"
-  },
-  "promos": {
-    "bankInstallment": {
-      "title": "Installments with Banque Misr",
-      "desc": "Up to 24 months, 0% interest"
-    },
-    "buyNow": {
-      "title": "Buy now, pay later",
-      "desc": "Start with 0% down payment"
-    },
-    "discount": {
-      "title": "20% off",
-      "desc": "On your first order"
-    },
-    "freeShipping": {
-      "title": "Free shipping",
-      "desc": "On orders over 500 EGP"
-    },
-    "freshProducts": {
-      "title": "Always fresh",
-      "desc": "Picked and delivered the same day"
-    },
-    "support": {
-      "title": "24/7 support",
-      "desc": "We're here whenever you need us"
-    },
-    "easyReturn": {
-      "title": "Easy returns",
-      "desc": "Free returns within 14 days"
-    },
-    "securePayment": {
-      "title": "Secure payment",
-      "desc": "Your payments are always protected"
-    }
-  },
+
   "FORGOT_PASSWORD": {
     "LEFT_TITLE": "Reset Your Password",
     "LEFT_DESC": "Don't worry, it happens to the best of us. We'll help you get back into your account in no time.",
@@ -353,6 +366,7 @@
     "ERROR_PASSWORDS_MATCH": "Passwords do not match",
     "BTN_RESET_PASSWORD": "Reset Password"
   },
+
   "orders": {
     "title": "My Orders",
     "countLabel": "orders",
@@ -369,6 +383,7 @@
       "inProgress": "In progress"
     }
   },
+
   "wishlist": {
     "breadcrumb": {
       "home": "Home",
@@ -393,6 +408,7 @@
       "continueBrand": "Continue Shopping"
     }
   },
+
   "cart": {
     "breadcrumb": {
       "home": "Home",
@@ -429,9 +445,60 @@
       "startShopping": "Start Shopping"
     }
   },
+
+  "CHECKOUT": {
+    "BREADCRUMB_HOME": "Home",
+    "BREADCRUMB_CART": "Cart",
+    "BREADCRUMB_CHECKOUT": "Checkout",
+    "TITLE": "Complete Your Order",
+    "SUBTITLE": "Review your items and complete your purchase",
+    "BACK_TO_CART": "Back to Cart",
+    "SHIPPING_TITLE": "Shipping Address",
+    "SHIPPING_SUBTITLE": "Where should we deliver your order?",
+    "SAVED_ADDRESS": "Use a saved address",
+    "CLEAR": "Clear",
+    "OR_NEW": "Or fill in a new address below",
+    "CITY": "City",
+    "CITY_PLACEHOLDER": "e.g. Cairo, Alexandria, Giza",
+    "CITY_REQUIRED": "City is required",
+    "CITY_MIN": "City must be at least 3 characters",
+    "STREET": "Street Address",
+    "STREET_PLACEHOLDER": "Street name, building number, floor, apartment...",
+    "STREET_REQUIRED": "Street address is required",
+    "STREET_MIN": "Must be at least 10 characters",
+    "STREET_MAX": "Must not exceed 200 characters",
+    "PHONE": "Phone Number",
+    "PHONE_PLACEHOLDER": "01xxxxxxxxx",
+    "PHONE_HINT": "Egyptian numbers only",
+    "PHONE_REQUIRED": "Phone number is required",
+    "PHONE_INVALID": "Enter a valid Egyptian number (e.g. 01012345678)",
+    "PAYMENT_TITLE": "Payment Method",
+    "PAYMENT_SUBTITLE": "Choose how you'd like to pay",
+    "CASH": "Cash on Delivery",
+    "CASH_DESC": "Pay when your order arrives at your doorstep",
+    "ONLINE": "Pay Online",
+    "ONLINE_DESC": "Secure payment with Credit/Debit Card via Stripe",
+    "SECURE_TITLE": "Secure & Encrypted",
+    "SECURE_DESC": "Your payment info is protected with 256-bit SSL encryption",
+    "SUMMARY": "Order Summary",
+    "ITEMS": "{{count}} items",
+    "EGP": "EGP",
+    "SUBTOTAL": "Subtotal",
+    "SHIPPING": "Shipping",
+    "FREE": "FREE",
+    "TOTAL": "Total",
+    "LOADING": "Loading your cart...",
+    "PLACE_ORDER": "Place Order",
+    "PROCEED_PAYMENT": "Proceed to Payment",
+    "SECURE": "Secure",
+    "FAST_DELIVERY": "Fast Delivery",
+    "EASY_RETURNS": "Easy Returns"
+  },
+
   "ACCOUNT": {
     "TITLE": "Account"
   },
+
   "SETTINGS": {
     "TITLE": "Account Settings",
     "SUBTITLE": "Update your profile information and change your password",
@@ -492,81 +559,7 @@
       "TOGGLE_PASSWORD": "Toggle password visibility"
     }
   },
-  "CHECKOUT": {
-    "BREADCRUMB_HOME": "Home",
-    "BREADCRUMB_CART": "Cart",
-    "BREADCRUMB_CHECKOUT": "Checkout",
-    "TITLE": "Complete Your Order",
-    "SUBTITLE": "Review your items and complete your purchase",
-    "BACK_TO_CART": "Back to Cart",
-    "SHIPPING_TITLE": "Shipping Address",
-    "SHIPPING_SUBTITLE": "Where should we deliver your order?",
-    "SAVED_ADDRESS": "Use a saved address",
-    "CLEAR": "Clear",
-    "OR_NEW": "Or fill in a new address below",
-    "CITY": "City",
-    "CITY_PLACEHOLDER": "e.g. Cairo, Alexandria, Giza",
-    "CITY_REQUIRED": "City is required",
-    "CITY_MIN": "City must be at least 3 characters",
-    "STREET": "Street Address",
-    "STREET_PLACEHOLDER": "Street name, building number, floor, apartment...",
-    "STREET_REQUIRED": "Street address is required",
-    "STREET_MIN": "Must be at least 10 characters",
-    "STREET_MAX": "Must not exceed 200 characters",
-    "PHONE": "Phone Number",
-    "PHONE_PLACEHOLDER": "01xxxxxxxxx",
-    "PHONE_HINT": "Egyptian numbers only",
-    "PHONE_REQUIRED": "Phone number is required",
-    "PHONE_INVALID": "Enter a valid Egyptian number (e.g. 01012345678)",
-    "PAYMENT_TITLE": "Payment Method",
-    "PAYMENT_SUBTITLE": "Choose how you'd like to pay",
-    "CASH": "Cash on Delivery",
-    "CASH_DESC": "Pay when your order arrives at your doorstep",
-    "ONLINE": "Pay Online",
-    "ONLINE_DESC": "Secure payment with Credit/Debit Card via Stripe",
-    "SECURE_TITLE": "Secure & Encrypted",
-    "SECURE_DESC": "Your payment info is protected with 256-bit SSL encryption",
-    "SUMMARY": "Order Summary",
-    "ITEMS": "{{count}} items",
-    "EGP": "EGP",
-    "SUBTOTAL": "Subtotal",
-    "SHIPPING": "Shipping",
-    "FREE": "FREE",
-    "TOTAL": "Total",
-    "LOADING": "Loading your cart...",
-    "PLACE_ORDER": "Place Order",
-    "PROCEED_PAYMENT": "Proceed to Payment",
-    "SECURE": "Secure",
-    "FAST_DELIVERY": "Fast Delivery",
-    "EASY_RETURNS": "Easy Returns"
-  },
-  "errors": {
-    "name": {
-      "required": "Name is required. Example: Ahmed Ali",
-      "minlength": "Name is too short, use at least 3 characters. Example: Ahmed Ali",
-      "maxlength": "Name is too long, use at most 20 characters"
-    },
-    "email": {
-      "required": "Email is required. Example: ahmed@gmail.com",
-      "invalid": "Invalid email format. Example: ahmed@gmail.com"
-    },
-    "password": {
-      "required": "Password is required",
-      "pattern": "At least 8 characters with a letter, a number and a symbol. Example: Ahmed@123"
-    },
-    "rePassword": {
-      "required": "Please confirm your password",
-      "mismatch": "Passwords do not match"
-    },
-    "phone": {
-      "required": "Phone number is required. Example: 01012345678",
-      "pattern": "Enter a valid Egyptian number. Example: 01012345678"
-    },
-    "rememberMe": {
-      "required": "Please check Keep me signed in to continue"
-    },
-    "terms": "You must accept the terms to continue"
-  },
+
   "ADDRESSES": {
     "TITLE": "My Addresses",
     "SUBTITLE": "Manage your saved delivery addresses",
@@ -606,5 +599,33 @@
       "CANCEL": "Cancel",
       "SAVE": "Save Address"
     }
+  },
+
+  "errors": {
+    "name": {
+      "required": "Name is required. Example: Ahmed Ali",
+      "minlength": "Name is too short, use at least 3 characters. Example: Ahmed Ali",
+      "maxlength": "Name is too long, use at most 20 characters"
+    },
+    "email": {
+      "required": "Email is required. Example: ahmed@gmail.com",
+      "invalid": "Invalid email format. Example: ahmed@gmail.com"
+    },
+    "password": {
+      "required": "Password is required",
+      "pattern": "At least 8 characters with a letter, a number and a symbol. Example: Ahmed@123"
+    },
+    "rePassword": {
+      "required": "Please confirm your password",
+      "mismatch": "Passwords do not match"
+    },
+    "phone": {
+      "required": "Phone number is required. Example: 01012345678",
+      "pattern": "Enter a valid Egyptian number. Example: 01012345678"
+    },
+    "rememberMe": {
+      "required": "Please check Keep me signed in to continue"
+    },
+    "terms": "You must accept the terms to continue"
   }
 }
