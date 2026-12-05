@@ -8,6 +8,18 @@ body{
     font-family: 'exo';
 }
 
+
+.leaflet-container img,
+.leaflet-container .leaflet-tile {
+  max-width: none !important;
+  max-height: none !important;
+}
+
+.leaflet-pane,
+.leaflet-top,
+.leaflet-bottom {
+  z-index: 0 !important;
+}
 .font-regular {
     font-weight: 400;
 }

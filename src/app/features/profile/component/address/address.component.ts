@@ -40,11 +40,7 @@ export class AddressComponent implements OnInit {
   address = signal<Address[]>([]);
   editingId = signal<string | null>(null);
   isAddressExist = computed(() => this.address().length >= 1);
-ngOnInit(): void {
-  if (isPlatformBrowser(this.platformId)) {
-    this.showAddress();
-  }
-}
+
   addressForm = this.FB.group({
     name: ['', [Validators.required, Validators.minLength(2)]],
     details: ['', [Validators.required, Validators.minLength(3)]],
@@ -52,36 +48,48 @@ ngOnInit(): void {
     city: ['', [Validators.required]],
   });
 
+  ngOnInit(): void {
+    if (isPlatformBrowser(this.platformId)) {
+      this.showAddress();
+    }
+  }
 
   // ================= Map =================
   private async initMap(lat = 30.0444, lng = 31.2357): Promise<void> {
     if (!isPlatformBrowser(this.platformId)) return;
 
-    if (!this.L) {
-      this.L = await import('leaflet');
-    }
-    const L = this.L;
+    try {
+      if (!this.L) {
+        const mod: any = await import('leaflet');
+        this.L = mod.default ?? mod;
+      }
+      const L = this.L;
 
-    if (this.map) {
+      if (this.map) {
+        setTimeout(() => this.map!.invalidateSize(), 100);
+        return;
+      }
+
+      this.map = L.map(this.mapContainer.nativeElement).setView([lat, lng], 13);
+
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; OpenStreetMap contributors',
+        maxZoom: 19,
+      }).addTo(this.map);
+
+      this.map.on('click', (e: Leaflet.LeafletMouseEvent) => {
+        this.setMarker(e.latlng.lat, e.latlng.lng);
+      });
+
       setTimeout(() => this.map!.invalidateSize(), 100);
-      return;
+    } catch (err) {
+      console.error('Map init failed:', err);
+      this.locationError.set('تعذر تحميل الخريطة');
     }
-
-    this.map = L.map(this.mapContainer.nativeElement).setView([lat, lng], 13);
-
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '&copy; OpenStreetMap contributors',
-      maxZoom: 19,
-    }).addTo(this.map);
-
-    this.map.on('click', (e: Leaflet.LeafletMouseEvent) => {
-      this.setMarker(e.latlng.lat, e.latlng.lng);
-    });
-
-    setTimeout(() => this.map!.invalidateSize(), 100);
   }
 
-  private setMarker(lat: number, lng: number): void {
+  private async setMarker(lat: number, lng: number): Promise<void> {
+    if (!this.map) await this.initMap(lat, lng);
     if (!this.map || !this.L) return;
 
     if (this.marker) {
